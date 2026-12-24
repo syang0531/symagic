@@ -6,7 +6,12 @@
 Minecraft **26.2** / **NeoForge 26.2** (Java 25) 모드. **다른 모드에 의존하지 않는다** —
 재료는 전부 바닐라이고, 전용 서버에서도 동작한다.
 
-[CurseForge](https://www.curseforge.com/minecraft/mc-mods/symagic) · MIT
+> **이 저장소는 더 배포하지 않는다.** SY Magic은 SY World Core
+> ([`syang0531/syworks`](https://github.com/syang0531/syworks),
+> [CurseForge](https://www.curseforge.com/minecraft/mc-mods/syworks))의 한 모듈로 옮겨졌다.
+> 예전 CurseForge 페이지(프로젝트 `1705439`)는 이제 SY Survivors의 것이다.
+
+MIT
 
 전체 설계는 [docs/기획.md](docs/기획.md).
 
