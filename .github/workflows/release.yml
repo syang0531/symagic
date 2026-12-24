@@ -1,6 +1,10 @@
 name: Release
 
-# Push a version tag (e.g. v0.1.0) to build the mod and publish it to CurseForge.
+# Push a version tag (e.g. v0.1.0) to build the mod and create a GitHub Release.
+#
+# This workflow no longer uploads to CurseForge. Project 1705439 used to be SY Magic and is now
+# SY Survivors (syang0531/sysurvivors); SY Magic ships as part of SY World Core
+# (syang0531/syworks). Uploading from here would put an SY Magic jar on another mod's page.
 #   git tag v0.1.0
 #   git push origin v0.1.0
 on:
@@ -55,14 +59,6 @@ jobs:
             echo "$BODY"
             echo "CHANGELOG_EOF"
           } >> "$GITHUB_OUTPUT"
-
-      - name: Publish to CurseForge
-        env:
-          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
-          CHANGELOG: ${{ steps.changelog.outputs.body }}
-          RELEASE_TYPE: release
-        # CurseForgeGradle is not configuration-cache compatible, so disable it for this task only.
-        run: ./gradlew publishCurseForge -Pmod_version=${{ steps.version.outputs.version }} --no-configuration-cache
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v3

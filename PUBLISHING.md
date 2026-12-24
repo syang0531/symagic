@@ -1,5 +1,10 @@
 # SY Magic 배포 가이드 (CurseForge)
 
+> **2026-12-24부터 이 저장소는 CurseForge에 올리지 않는다.** 프로젝트 `1705439`는 SY Survivors
+> (`syang0531/sysurvivors`)가 이어 쓰고, SY Magic은 SY World Core(`syang0531/syworks`)에서 나간다.
+> 릴리스 워크플로에서 업로드 단계를 뺐고 `curseforge_project_id`는 `000000`이다 — 여기서 태그를 밀면
+> GitHub Release만 생긴다. 아래 내용은 그 전의 기록이다.
+
 **한 번만 준비(A)** 해두면 이후에는 **태그만 push하면 자동 배포(B)** 됩니다.
 
 버전 정보: Minecraft **26.2** / NeoForge **26.2.0.88** / **Java 25**.
